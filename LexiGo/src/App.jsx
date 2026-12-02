@@ -105,6 +105,7 @@ export default function App() {
 
   const nextExercise = useCallback(() => {
     setCorrection(null);
+    setPage('exercise');
     setSession((prev) => {
       if (!prev) return prev;
       if (prev.index >= prev.exerciseIds.length - 1) return prev;

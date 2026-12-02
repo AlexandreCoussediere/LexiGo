@@ -562,6 +562,27 @@ img {
 .chapter-card.accent-amber::before {
   background: #d97706;
 }
+.chapter-card.accent-indigo::before {
+  background: #4f46e5;
+}
+.chapter-card.accent-crimson::before {
+  background: #dc2626;
+}
+.chapter-card.accent-teal::before {
+  background: #0d9488;
+}
+.chapter-card.accent-orange::before {
+  background: #ea580c;
+}
+.chapter-card.accent-purple::before {
+  background: #9333ea;
+}
+.chapter-card.accent-emerald::before {
+  background: #10b981;
+}
+.chapter-card.accent-slate::before {
+  background: #64748b;
+}
 .chapter-card .chapter-title {
   font-size: 1.25rem;
   font-weight: 700;
